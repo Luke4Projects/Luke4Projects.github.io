@@ -23,23 +23,23 @@ body {
 }
 
 .nav-bar li {
-  float: right;
+    float: right;
 }
 
 .nav-bar li a {
-  display: block;
-  color: #BB6653;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
+    display: block;
+    color: #BB6653;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
 }
 
 .nav-bar li a:hover {
-  color: #F08B51;
+    color: #F08B51;
 }
 
 .title-name {
-    position:fixed;
+    position: absolute;
     margin-top: auto;
     margin-left: 1%;
 }
@@ -51,14 +51,14 @@ body {
 
 .main-content {
     color: #F08B51;
-    border-style:dashed;
-    border-color:#BB6653;
+    border-style: dashed;
+    border-color: #BB6653;
     margin: 2%;
     display: inline-block;
     font-size: 200%;
 }
 
-.main-content > * {
+.main-content>* {
     margin: 2%;
 }
 
